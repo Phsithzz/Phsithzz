@@ -84,9 +84,7 @@
      <br />
   <br />
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/phoosith?theme=nord&font=Fira+Code" />
-  <br />
-  <br />
+
   <a href="https://www.hackerrank.com/profile/Phsithzz">
   <img src="https://coderstatscard.vercel.app/api/card?platform=hackerrank&username=Phsithzz&bg_color=2e3440&title_color=88c0d0&text_color=eceff4&border_color=4c566a" />
 </p>
